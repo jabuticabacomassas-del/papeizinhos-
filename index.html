@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Papeizinhos</title>
+  <style>
+    /* Fonte misteriosa */
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Roboto+Mono&display=swap');
+
+    body {
+      background: radial-gradient(circle at top, #0d0d0d, #000000);
+      color: #e0e0e0;
+      font-family: 'Roboto Mono', monospace;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px 20px 20px;
+    }
+
+    h1 {
+      font-family: 'Cinzel Decorative', cursive;
+      font-size: 3em;
+      color: #ffffff;
+      text-shadow: 0 0 15px #555;
+      margin-bottom: 20px;
+    }
+
+    p {
+      max-width: 900px;
+      margin: 0 auto;
+      font-size: 1.2em;
+      line-height: 1.6;
+      color: #bdbdbd;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 40px;
+    }
+
+    .card {
+      background: linear-gradient(145deg, #1a1a1a, #0d0d0d);
+      border: 1px solid #333;
+      border-radius: 12px;
+      width: 220px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(255,255,255,0.05);
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 25px rgba(255,255,255,0.15);
+    }
+
+    .card h2 {
+      font-family: 'Cinzel Decorative', cursive;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 1.1em;
+      margin-bottom: 20px;
+      color: #aaa;
+    }
+
+    .card button {
+      background: #222;
+      color: #e0e0e0;
+      border: 1px solid #444;
+      padding: 10px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .card button:hover {
+      background: #444;
+      color: #fff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9em;
+      color: #777;
+    }
+
+    footer a {
+      color: #aaa;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #fff;
+    }
+
+    .qr img {
+      margin-top: 15px;
+      border: 2px solid #333;
+      border-radius: 8px;
+      box-shadow: 0 0 15px rgba(255,255,255,0.1);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Papeizinhos</h1>
+    <p>
+      Oferecemos quatro versões exclusivas de um mesmo produto, cada uma com conteúdo diferenciado e valores acessíveis. 
+      Você pode escolher entre a opção Atrasado por R$6, a versão Sair de sala também por R$6, ou a alternativa Ir embora por R$10. 
+      Para quem deseja aproveitar ainda mais, disponibilizamos o Pacote com 6 por apenas R$15, reunindo todas as opções em um só conjunto. 
+      Cada variante mantém o mesmo formato, mas traz conteúdos únicos para atender diferentes necessidades, garantindo praticidade e variedade em um só lugar.
+    </p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>Atrasado</h2>
+      <p>R$6</p>
+      <button onclick="alert('Você tem certeza? Se sim, fale com quem deu o site.')">Selecionar</button>
+    </div>
+    <div class="card">
+      <h2>Matar aula</h2>
+      <p>R$6</p>
+      <button onclick="alert('Você tem certeza? Se sim, fale com quem deu o site.')">Selecionar</button>
+    </div>
+    <div class="card">
+      <h2>Ir embora</h2>
+      <p>R$10</p>
+      <button onclick="alert('Você tem certeza? Se sim, fale com quem deu o site.')">Selecionar</button>
+    </div>
+    <div class="card">
+      <h2>Conjunto 6 papeis</h2>
+      <p>R$15</p>
+      <button onclick="alert('Você tem certeza? Se sim, fale com quem deu o site.')">Selecionar</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>Link fixo: <a href="https://seulink.com" target="_blank">https://seulink.com</a></p>
+    <div class="qr">
+      <img src="qr-code.png" alt="QR Code para acessar o site" width="150">
+    </div>
+  </footer>
+</body>
+</html>
